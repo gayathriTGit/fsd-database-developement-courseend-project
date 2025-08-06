@@ -1,0 +1,92 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<html>
+<head>
+    <title>Gym Management System</title>
+    <link rel="stylesheet" type="text/css" href="style2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <header>Gym Management System</header>
+    <div class="navbar">
+        <div class="dropdown">
+            <button class="dropbtn">Classes
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a href="register">Zumba</a>
+            </div>
+        </div>
+    </div>
+    <section class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Welcome to My Fitness Tips! We are dedicated to helping you achieve your fitness goals and live a healthy lifestyle. Our mission is to provide you with valuable workout routines, fitness tips, and expert guidance to support you on your fitness journey.</p>
+        </div>
+    </section>
+
+    <section class="workouts">
+        <h2>Workout Routines</h2>
+        <table>
+            <tr>
+                <th>Workout</th>
+                <th>Description</th>
+                <th>Image</th>
+            </tr>
+            <tr>
+                <td>Push-ups</td>
+                <td>A classic exercise that targets the chest, arms, and core.</td>
+                <td><img src="https://cdn-icons-png.flaticon.com/512/2548/2548530.png" alt="Push-ups"></td>
+            </tr>
+            <tr>
+                <td>Squats</td>
+                <td>A lower body exercise that targets the legs and glutes.</td>
+                <td><img src="https://cdn-icons-png.flaticon.com/512/3043/3043290.png" alt="Squats"></td>
+            </tr>
+            <tr>
+                <td>Plank</td>
+                <td>A core exercise that helps strengthen the abs and back.</td>
+                <td><img src="https://cdn-icons-png.flaticon.com/512/2647/2647657.png" alt="Plank"></td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="equipment">
+        <h2>Fitness Equipment</h2>
+        <div class="container">
+            <div class="equipment-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/1053/1053916.png" alt="Dumbbells">
+                <h3>Dumbbells</h3>
+                <p>Dumbbells are versatile strength training tools that can be used for a wide range of exercises targeting various muscle groups.</p>
+            </div>
+            <div class="equipment-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/2447/2447530.png" alt="Resistance Bands">
+                <h3>Resistance Bands</h3>
+                <p>Resistance bands provide a convenient and portable way to add resistance to your workouts, helping to build strength and improve flexibility.</p>
+            </div>
+            <div class="equipment-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/120/120479.png" alt="Exercise Ball">
+                <h3>Exercise Ball</h3>
+                <p>An exercise ball is a versatile tool that can be used for core exercises, stability training, and improving balance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="tips">
+        <h2>Fitness Tips</h2>
+        <ul>
+            <li>Stay hydrated during workouts.</li>
+            <li>Warm up to prevent injuries.</li>
+            <li>Listen to your body and rest when needed.</li>
+            <li>Incorporate strength training exercises.</li>
+            <li>Focus on flexibility with stretching exercises.</li>
+            <li>Eat a balanced diet for fuel and nutrition.</li>
+            <li>Set realistic goals and track your progress.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2023 My Fitness Tips. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

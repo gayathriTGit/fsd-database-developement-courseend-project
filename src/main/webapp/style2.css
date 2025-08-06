@@ -1,0 +1,169 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-size: xx-large;
+}
+
+h1 {
+    margin: 0;
+}
+
+.navbar {
+    overflow: hidden;
+    background-color: #d4c622;
+}
+
+.navbar a {
+    float: left;
+    font-size: 16px;
+    color: #333;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.dropdown {
+    float: left;
+    overflow: hidden;
+}
+
+.dropdown .dropbtn {
+    font-size: 16px;
+    border: none;
+    outline: none;
+    color: #333;
+    padding: 14px 16px;
+    background-color: inherit;
+    font-family: inherit;
+    margin: 0;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+    background-color: #333;
+    color: #fff;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    float: none;
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+section {
+    padding: 40px 20px;
+    margin-bottom: 5px;
+    background-color: #fff;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+.hero {
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.hero .hero-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.hero .hero-content h2 {
+    color: #fff;
+}
+
+.about {
+    background-color: #fff4f4;
+}
+
+.container {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 1px solid #4a4a4a;
+}
+
+table th,
+table td {
+    padding: 10px;
+    border: 1px solid #4a4a4a;
+    text-align: left;
+}
+
+table th {
+    background-color: #d4c622;
+    color: #333;
+}
+
+table td img {
+    max-width: 100px;
+    height: auto;
+}
+
+.equipment-item {
+    text-align: center;
+    background-color: #f3f3f3;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.equipment-item img {
+    max-width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.equipment-item h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.equipment-item p {
+    font-size: 14px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.tips {
+    background-color: #fff8f8;
+    line-height: 30px;
+}
+
